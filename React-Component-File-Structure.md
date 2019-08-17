@@ -33,4 +33,9 @@ Apply:
 ## Part 4
 Export component to be used in project.
 
-`export default ComponentsScreen;`
+`export default MyComponent;`
+
+## Part 5
+To use component in another part of project, import:
+
+`import MyComponent from './src/screens/my-component';`
