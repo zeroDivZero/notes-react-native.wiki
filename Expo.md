@@ -22,3 +22,5 @@ Starting project should open webpage with QR code (also in shell window). Scan w
 In Terminal where Expo started, press 'i' to start app in iOS Simulator. If Simulator is installed, will automatically launch. First time will install Expo app and need to tap on Expo app to start manually. Subsequent runs automatically launch app.
 
 Similarly, to run in Android emulator, press 'a'.
+
+If running into issues starting, open simulator/emulator first and try again.
