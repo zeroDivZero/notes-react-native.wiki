@@ -18,5 +18,7 @@ Can also set `start` script `npm start` with `expo start`.
 # Run App on Device
 Starting project should open webpage with QR code (also in shell window). Scan with camera app on device to open it with Expo client. Any change is immediately reloaded.
 
-# Run App in Simulator
-In Terminal where Expo started, press 'i'. If Simulator is installed, will automatically launch. First time will install Expo app and need to tap on Expo app to start manually. Subsequent runs automatically launch app.
+# Run App in Simulator/Emulator
+In Terminal where Expo started, press 'i' to start app in iOS Simulator. If Simulator is installed, will automatically launch. First time will install Expo app and need to tap on Expo app to start manually. Subsequent runs automatically launch app.
+
+Similarly, to run in Android emulator, press 'a'.
